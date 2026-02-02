@@ -5,7 +5,7 @@
 
 ---
 
-## 📋 Índice
+## Índice
 
 1. [Resumen Ejecutivo](#resumen-ejecutivo)
 2. [Arquitectura del Sistema](#arquitectura-del-sistema)
@@ -37,7 +37,7 @@ Sistema de inspección visual automática para control de calidad de **botellas*
 
 ---
 
-## 🏗️ Arquitectura del Sistema
+## Arquitectura del Sistema
 
 ```text
 ┌���────────────────────────────────────────────────────────────┐
@@ -74,7 +74,7 @@ Sistema de inspección visual automática para control de calidad de **botellas*
 
 ---
 
-## ⚙️ Hardware y Configuración
+## Hardware y Configuración
 
 ### 🎥 Cámaras SICK
 
@@ -99,7 +99,7 @@ Sistema de inspección visual automática para control de calidad de **botellas*
 | Coil de rechazo | 17          |
 | Duración de pulso | 500ms     |
 
-### 💾 Base de Datos
+### Base de Datos
 
 | Parámetro | Valor      |
 |-----------|------------|
@@ -107,7 +107,7 @@ Sistema de inspección visual automática para control de calidad de **botellas*
 | Archivo   | `inspection.db` |
 | ORM       | SQLAlchemy |
 
-### 🔄 Redis
+###  Redis
 
 | Parámetro | Valor                  |
 |-----------|------------------------|
@@ -116,7 +116,7 @@ Sistema de inspección visual automática para control de calidad de **botellas*
 
 ---
 
-## 📦 Módulos Principales
+##  Módulos Principales
 
 ### 1. app/config/
 
@@ -340,7 +340,7 @@ Utilidades de procesamiento.
 
 ---
 
-## 🔄 Flujo Completo de Inspección
+## Flujo Completo de Inspección
 
 ```mermaid
 graph TD
@@ -375,7 +375,7 @@ graph TD
 
 ---
 
-## 📡 API Endpoints (Principales)
+## API Endpoints (Principales)
 
 ### Autenticación
 ```http
@@ -423,7 +423,7 @@ GET    /api/diagnostics/metrics         # Métricas sistema
 
 ---
 
-## 🔧 Dependencias Principales
+## Dependencias Principales
 ```text
 FastAPI >= 0.100.0
 Uvicorn
@@ -442,7 +442,7 @@ Click
 
 ---
 
-## 🔐 Autenticación
+## Autenticación
 
 - Método: JWT (JSON Web Tokens)
 - Algoritmo: HS256
@@ -456,7 +456,7 @@ Authorization: Bearer <token>
 
 ---
 
-## 📊 Base de Datos (SQLite)
+## Base de Datos (SQLite)
 
 Tablas principales:
 - `inspections` - Historial de inspecciones
@@ -479,7 +479,7 @@ Accesos:
 
 ---
 
-## 📁 Estructura de Archivos
+## Estructura de Archivos
 ```text
 uploads/           # Imágenes capturadas
 reports/           # Reportes PDF/TXT
@@ -491,7 +491,7 @@ inspection.db      # Base de datos SQLite
 
 ---
 
-## 🛠️ Algoritmos de Comparación
+## Algoritmos de Comparación
 
 1. SSIM (Structural Similarity Index)  
    Compara similitud estructural entre patrón e inspección.
@@ -507,7 +507,7 @@ inspection.db      # Base de datos SQLite
 
 ---
 
-## ⚡ Optimizaciones
+## Optimizaciones
 
 - Multiprocessing: 1 proceso aislado por cámara
 - Shared Memory: Transferencia de frames sin copia
@@ -519,7 +519,7 @@ inspection.db      # Base de datos SQLite
 
 ---
 
-## 📝 Notas de Decompilación
+## Notas de Decompilación
 
 - Total archivos decompilados: 1894
 - Archivos parciales: ~60% (opcodes Python 3.11 no soportados)
