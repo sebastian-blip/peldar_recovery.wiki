@@ -339,40 +339,6 @@ Utilidades de procesamiento.
 
 ---
 
-## Flujo Completo de Inspección
-
-```mermaid
-graph TD
-    A[Usuario solicita inspección] --> B[API: POST /api/v1/inspections]
-    B --> C[InspectionService.create_inspection]
-    C --> D{Modo Multi-Patrón?}
-    D -->|Sí| E[Cargar todos los patrones activos]
-    D -->|No| F[Cargar patrón por defecto]
-    E --> G[CameraService.capture_combined_pattern]
-    F --> G
-    G --> H[SICKCameraManager.capture_synced]
-    H --> I[Trigger 4 cámaras simultáneamente]
-    I --> J[Esperar frames sincronizados por timestamp]
-    J --> K[ImageProcessor: Unwarp + Stitch]
-    K --> L[DetectionService: Detectar botellas]
-    L --> M{Botellas detectadas?}
-    M -->|No| N[FAIL - No bottles]
-    M -->|Sí| O[Para cada botella]
-    O --> P[Crop ROI de botella]
-    P --> Q[ImagePreprocessor: Resize + Normalizar]
-    Q --> R[ImageAligner: Alinear con patrón]
-    R --> S[PatternComparator: SSIM + Histograma]
-    S --> T{Score >= 93%?}
-    T -->|Sí| U[PASS]
-    T -->|No| V[FAIL - Defecto detectado]
-    U --> W[Guardar resultado en DB]
-    V --> X[ModbusService: Pulso rechazo PLC]
-    X --> W
-    W --> Y[ReportGenerator: PDF opcional]
-    Y --> Z[Retornar InspectionResponse]
-```
-
----
 
 ## API Endpoints (Principales)
 
