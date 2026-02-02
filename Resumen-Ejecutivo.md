@@ -73,30 +73,6 @@ Sistema de inspección visual automática para control de calidad de **botellas*
 
 ---
 
-## Hardware y Configuración
-
-### 🎥 Cámaras SICK
-
-| Parámetro      | Valor                              |
-|----------------|------------------------------------|
-| Modelo         | SICK (GigE Vision / GenICam)       |
-| Cantidad       | 4 cámaras                          |
-| IPs            | 192.168.0.10, 192.168.0.11, 192.168.0.12, 192.168.0.13 |
-| Resolución     | 2048 x 1536 px                     |
-| Sensor         | 7.066mm x 5.3mm                    |
-| Lente          | 8mm focal length                   |
-| Driver         | `sick_gevgenTL.cti` (Harvesters)   |
-| Protocolo      | GigE Vision                        |
-| Trigger        | Hardware o Software                |
-
-### 🔌 PLC (Modbus TCP)
-
-| Parámetro       | Valor       |
-|-----------------|-------------|
-| IP              | 192.168.0.110 |
-| Puerto          | 502         |
-| Coil de rechazo | 17          |
-| Duración de pulso | 500ms     |
 
 ### Base de Datos
 
