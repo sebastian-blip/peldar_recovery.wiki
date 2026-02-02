@@ -20,7 +20,7 @@
 
 ---
 
-## 🎯 Resumen Ejecutivo
+## Resumen Ejecutivo
 
 Sistema de inspección visual automática para control de calidad de **botellas** usando **4 cámaras industriales SICK** con detección de defectos basada en comparación de patrones usando **SSIM (Structural Similarity Index)** y **análisis de histogramas**.
 
