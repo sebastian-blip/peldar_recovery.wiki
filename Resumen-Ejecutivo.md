@@ -1,4 +1,4 @@
-**Fecha de análisis:** 2 de Febrero, 2026  
+
 **Versión Python:** 3.11  
 **Framework:** FastAPI + Uvicorn  
 **Archivos decompilados:** 1894 archivos .py
