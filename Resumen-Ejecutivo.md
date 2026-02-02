@@ -41,8 +41,7 @@ Sistema de inspección visual automática para control de calidad de **botellas*
 
 ```text
 ┌���────────────────────────────────────────────────────────────┐
-│ FRONTEND (Web UI)                                           │
-│ http://localhost:3000                                       │
+│ FRONTEND (Web UI)                                           │                                  │
 └────────────────────┬────────────────────────────────────────┘
                      │ HTTP/REST
                      ▼
@@ -465,7 +464,7 @@ Tablas principales:
 
 ---
 
-## 🚀 Ejecución
+## Ejecución
 ```bash
 python main.py
 # o
@@ -516,6 +515,20 @@ inspection.db      # Base de datos SQLite
 - OpenCV Optimized: `cv2.setUseOptimized(True)`
 - Redis Queue: Procesamiento asíncrono
 - Producer-Consumer: Captura desacoplada de procesamiento
+
+
+# Frontend compilado (Vue 3 + Vite) extraído del ejecutable.
+
+## Vistas
+
+- Login
+- Dashboard
+- Cámaras (control de 4 cámaras SICK)
+- Inspecciones
+- Patrones
+- Reportes
+- Configuración
+
 
 ---
 
